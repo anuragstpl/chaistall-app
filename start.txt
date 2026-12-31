@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.anuragstpl.chaistall/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.anuragstpl.chaistall/.MainActivity
+TotalTime: 981
+WaitTime: 991
+Complete

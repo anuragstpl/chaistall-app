@@ -1,0 +1,20 @@
+12-31 18:01:39.491  1129  3517 I IPCThreadState: oneway function results for code 2 on binder at 0x7afb9ee264c0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-31 18:01:40.432  1522  4021 I Ads     : Parental control value is stale. Refreshing.
+12-31 18:01:40.432  1522  4021 W Ads     : Play store is not installed or the service for parental controls is not available.
+12-31 18:01:40.432  1522  4021 I Ads     : Initialized AdMob in container 23.18.18 (190800-535401451)
+12-31 18:01:41.982  3948  4413 I Ads     : This request is sent from a test device.
+12-31 18:01:42.253  3948  4426 W Ads     : Invoke Firebase method getInstance error.
+12-31 18:01:42.253  3948  4426 W Ads     : The Google Mobile Ads SDK will not integrate with Firebase. Admob/Firebase integration requires the latest Firebase SDK jar, but Firebase SDK is either missing or out of date
+12-31 18:01:42.286  3948  4413 I Ads     : This request is sent from a test device.
+12-31 18:01:42.428  1472  4046 E IPCThreadState: Binder transaction failure: 200611/29189/-22
+12-31 18:01:42.543  3948  4397 W Ads     : Not retrying to fetch app settings
+12-31 18:01:42.551  3948  4423 W Ads     : Not retrying to fetch app settings
+12-31 18:01:42.697  3948  4429 W gstpl.chaistall: Long monitor contention with owner AdWorker(Default) #11 (4446) at java.lang.Object com.google.android.gms.internal.ads.zzhfx.zzd()(com.google.android.gms:play-services-ads@@24.4.0:2) waiters=0 in java.lang.Object com.google.android.gms.internal.ads.zzhfx.zzd() for 126ms
+12-31 18:01:42.724  3948  4413 I Ads     : This request is sent from a test device.
+12-31 18:01:42.836  3948  4387 W Ads     : Not retrying to fetch app settings
+12-31 18:01:43.002  3948  4452 W gstpl.chaistall: Long monitor contention with owner gads-29 (4492) at void com.google.android.gms.internal.ads.zzaxj.zza()(com.google.android.gms:play-services-ads@@24.4.0:33) waiters=0 in void com.google.android.gms.internal.ads.zzaxj.zza() for 702ms
+12-31 18:01:43.293  1103  1126 D LocalBluetoothProfileManager: Adding local HEADSET profile
+12-31 18:01:43.294  1103  1126 D BluetoothHeadset: Binding service...
+12-31 18:01:43.394  1103  1128 D BluetoothHeadset: Proxy object connected
+12-31 18:01:44.252  1472  4574 I NearbyDiscovery: FastPair: HeadsetPieceImage, grant permission files:0 [CONTEXT service_id=265 ]
+12-31 18:01:44.997  1103  1126 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.TrackpadSettingsController
