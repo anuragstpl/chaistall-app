@@ -25,7 +25,8 @@ export function installTestHooks(): void {
     /** Plays a day by the orders; customers in `wrong` get the wrong sugar and a raw boil. Stops when customer `stop` reaches the counter (-1: to the end). */
     async auto(wrong: number[] = [], stop = -1, pace = 250, daily?: number) {
       go(dayScreen(daily === undefined ? {} : { daily }));
-      if (await until(() => !!document.querySelector(".sheet-wrap .btn.primary"), 6000)) {
+      // the first-day how-to sheet shows once the 3D stall has loaded, which can take a while on a slow phone
+      if (await until(() => !!document.querySelector(".sheet-wrap .btn.primary") || w.__day?.phase === "order", 45000) && document.querySelector(".sheet-wrap .btn.primary")) {
         await wait(300);
         click(".sheet-wrap .btn.primary");
       }
