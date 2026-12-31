@@ -23,9 +23,9 @@ const TEST: Record<"android" | "ios", Units> = {
 };
 
 const LIVE_ANDROID: Units = {
-  banner: "__BANNER__",
-  rewarded: "__REWARDED__",
-  interstitial: "__INTERSTITIAL__",
+  banner: "ca-app-pub-8720815874378650/5188733444",
+  rewarded: "ca-app-pub-8720815874378650/4953618085",
+  interstitial: "ca-app-pub-8720815874378650/1014373076",
 };
 
 // Tauri sets TAURI_ENV_DEBUG=true for `tauri dev` and `tauri build --debug`.
